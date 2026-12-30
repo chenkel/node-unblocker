@@ -10,7 +10,7 @@
   "dependencies": {
     "async": "^2.0.0",
     "content-type": "^1.0.1",
-    "cookie": "^0.7.0",
+    "cookie": "^2.0.2",
     "debug": "^4.0.1",
     "iconv-lite": "^0.4.13",
     "lodash": "^4.17.11",
